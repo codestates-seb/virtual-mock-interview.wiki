@@ -8,3 +8,7 @@ Welcome to the virtual-mock-interview wiki!
 | DevOps | @hongsw | Silence detector Algorithm, System Architecture, CI/CD |
 | Frontend |   |   |
 | Frontend |   |   |
+
+## Tech
+ - https://github.com/typicode/json-server
+ - 
