@@ -5,6 +5,6 @@ Welcome to the virtual-mock-interview wiki!
 ## 참여자 
 | Role | Name | Features |
 |------|---|---|
-| DevOps | @hongsw |   |
-|      |   |   |
-|      |   |   |
+| DevOps | @hongsw | Silence detector Algorithm, System Architecture, CI/CD |
+| Frontend |   |   |
+| Frontend |   |   |
